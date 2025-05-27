@@ -35,5 +35,5 @@ dynamic_token_system/
 ├── server/          # Lógica del servidor y Dockerfile
 ├── shared/          # Configuración común (token)
 ├── docker-compose.yml
-└── README.md
+└── README.md <br>
 GitHub: @Silvy66
