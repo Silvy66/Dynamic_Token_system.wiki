@@ -1,6 +1,13 @@
 <html>
 <body>
-<!--StartFragment--><h2 data-start="195" data-end="225">⚙️ Arquitectura del Sistema</h2>
+<!--StartFragment--><h2 data-start="195" data-end="225"> # 📘 Inicio
+## Nombre del Proyecto:
+### Arquitectura del Proyecto
+
+Resumen:
+Este proyecto simula un sistema de autenticación basado en tokens dinámicos para validar transacciones entre un cliente y un servidor. Usa contenedores Docker y se orquesta mediante Docker Compose. Las imágenes están almacenadas en Docker Hub, y el código fuente se gestiona desde GitHub.
+
+⚙️ Arquitectura del Sistema</h2>
 <p data-start="227" data-end="488">Este sistema simula una transacción segura entre un cliente y un servidor utilizando claves dinámicas generadas y verificadas a través de tokens. Todo el entorno se ejecuta en contenedores Docker para facilitar la portabilidad, el despliegue y la escalabilidad.</p>
 <hr data-start="490" data-end="493">
 <h3 data-start="495" data-end="525">🧩 Componentes Principales</h3>
@@ -14,6 +21,12 @@ shared/config.py : Contiene funciones para generar y verificar tokens seguros.
 Docker Compose : Orquesta el entorno completo, creando la red y lanzando los servicios en contenedores.<br>
 Docker Hub:  Fuente de imágenes preconstruidas del cliente y servidor (silvy6/cliente_dockerfile, silvy6/servidor_dockerfile).<br>
 GitHub: Repositorio principal donde vive el código fuente y el archivo docker-compose.yml.
+
+
+## ⚙️Arquitectura del Sistema
+
+![Clave Dinamica Segura drawio](https://github.com/user-attachments/assets/5b9df0f5-7818-47ae-940f-c4b61de5f563)
+
 
 🔒 Seguridad
 La autenticación se basa en tokens dinámicos generados por el cliente e inmediatamente verificados por el servidor. Los tokens pueden basarse en hash, HMAC o claves RSA, según la configuración.
