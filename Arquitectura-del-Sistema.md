@@ -1,11 +1,14 @@
 <html>
 <body>
-<!--StartFragment--><h2 data-start="195" data-end="225"> # 📘 Inicio
-## Nombre del Proyecto:
-### Arquitectura del Proyecto
+<!--StartFragment--><h2 data-start="195" data-end="225"> 
+
+
+# 📘 Inicio
+###  Nombre del Proyecto:
+###  Sistema de Transacción Segura con Token Dinámico usando Docker
 
 Resumen:
-Este proyecto simula un sistema de autenticación basado en tokens dinámicos para validar transacciones entre un cliente y un servidor. Usa contenedores Docker y se orquesta mediante Docker Compose. Las imágenes están almacenadas en Docker Hub, y el código fuente se gestiona desde GitHub.
+Este proyecto simula un sistema de autenticación basado en tokens dinámicos para validar transacciones entre un cliente y un servidor. Usa contenedores Docker y se orquesta mediante Docker Compose. Las imágenes están almacenadas en Docker Hub, y el código fuente se gestiona desde GitHub.<br>
 
 ⚙️ Arquitectura del Sistema</h2>
 <p data-start="227" data-end="488">Este sistema simula una transacción segura entre un cliente y un servidor utilizando claves dinámicas generadas y verificadas a través de tokens. Todo el entorno se ejecuta en contenedores Docker para facilitar la portabilidad, el despliegue y la escalabilidad.</p>
