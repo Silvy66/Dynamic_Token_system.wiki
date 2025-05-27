@@ -81,7 +81,8 @@ Portabilidad: El sistema se puede ejecutar en cualquier máquina con Docker inst
 Escalabilidad: Se pueden lanzar múltiples instancias del cliente para simular carga.
 Aislamiento: Cada componente corre en su propio contenedor.
 Seguridad Extendible: Es posible integrar TLS, JWT o firmas digitales.
-Automatización futura (CI/CD): Puedes conectar GitHub con DockerHub para actualizar imágenes automáticamente.
+Automatización futura (CI/CD): Puedes conectar GitHub con DockerHub para actualizar imágenes automáticamente.<br>
+GitHub: @Silvy66
 
 </div></div><!--EndFragment-->
 </body>
