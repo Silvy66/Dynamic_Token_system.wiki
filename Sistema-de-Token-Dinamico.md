@@ -78,13 +78,6 @@ Puedes actualizarlas desde local usando:
 docker build -t silvy6/cliente_dockerfile ./client
 docker push silvy6/cliente_dockerfile
 
-### 📈 Posibles mejoras
-Agregar autenticación mutua.
 
-Registrar transacciones aceptadas/rechazadas en una base de datos.
-
-Añadir capa de cifrado (SSL) al socket.
-
-Convertir a microservicios REST con Flask o FastAPI.
 
 GitHub: @Silvy66
