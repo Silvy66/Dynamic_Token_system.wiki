@@ -86,3 +86,5 @@ Registrar transacciones aceptadas/rechazadas en una base de datos.
 Añadir capa de cifrado (SSL) al socket.
 
 Convertir a microservicios REST con Flask o FastAPI.
+
+GitHub: @Silvy66
