@@ -82,6 +82,13 @@ Escalabilidad: Se pueden lanzar múltiples instancias del cliente para simular c
 Aislamiento: Cada componente corre en su propio contenedor.
 Seguridad Extendible: Es posible integrar TLS, JWT o firmas digitales.
 Automatización futura (CI/CD): Puedes conectar GitHub con DockerHub para actualizar imágenes automáticamente.<br>
+
+📊 Posible Mejora
+Reemplazar la conexión con sockets por un API REST (Flask, FastAPI).
+
+Agregar persistencia (base de datos) para registrar transacciones.
+
+Implementar rotación de claves dinámicas cada X minutos.<br>
 GitHub: @Silvy66
 
 </div></div><!--EndFragment-->
