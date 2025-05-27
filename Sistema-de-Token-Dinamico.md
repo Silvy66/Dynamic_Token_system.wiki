@@ -1,15 +1,8 @@
 
-# 📘 Inicio
-
-## Nombre del Proyecto:
-Sistema de Transacción Segura con Token Dinámico usando Docker
+## Sistema de Token Dinámico
 
 Resumen:
 Este proyecto simula un sistema de autenticación basado en tokens dinámicos para validar transacciones entre un cliente y un servidor. Usa contenedores Docker y se orquesta mediante Docker Compose. Las imágenes están almacenadas en Docker Hub, y el código fuente se gestiona desde GitHub.
-
-## ⚙️Arquitectura del Sistema
-
-![Clave Dinamica Segura drawio](https://github.com/user-attachments/assets/5b9df0f5-7818-47ae-940f-c4b61de5f563)
 
 ## 🐳Contenedores
 
